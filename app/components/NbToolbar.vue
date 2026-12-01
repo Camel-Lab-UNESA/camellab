@@ -15,6 +15,7 @@ const { data: session } = await useAuthSession()
     <nav class="toolbar-nav" :aria-label="t('nav.main')">
       <NuxtLink to="/news" class="toolbar-link">{{ t('nav.news') }}</NuxtLink>
       <NuxtLink to="/articles" class="toolbar-link">{{ t('nav.articles') }}</NuxtLink>
+      <NuxtLink to="/team" class="toolbar-link">{{ t('nav.team') }}</NuxtLink>
     </nav>
     <LangSwitch />
     <UButton v-if="session?.user.role === 'internal'" to="/admin" :label="t('nav.admin')" icon="i-lucide-pen-line" color="neutral" variant="ghost" class="toolbar-account" />

@@ -18,6 +18,7 @@ export default defineContentConfig({
       source: 'about/*.md',
       schema: z.object({ tagline: z.string() })
     }),
+    team: defineCollection({ type: 'page', source: 'team/*.md' }),
     news: defineCollection({ type: 'page', source: 'news/*.md', schema: post }),
     articles: defineCollection({ type: 'page', source: 'articles/*.md', schema: post })
   }
