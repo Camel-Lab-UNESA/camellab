@@ -10,6 +10,8 @@ const post = z.object({
   visibility: z.enum(VISIBILITIES).default('public')
 })
 
+const text = z.object({ en: z.string(), id: z.string() })
+
 export default defineContentConfig({
   collections: {
     // One file per language: about/en.md and about/id.md feed the landing page.
@@ -18,7 +20,21 @@ export default defineContentConfig({
       source: 'about/*.md',
       schema: z.object({ tagline: z.string() })
     }),
-    team: defineCollection({ type: 'page', source: 'team/*.md' }),
+    team: defineCollection({
+      type: 'data',
+      source: 'team.yml',
+      schema: z.object({
+        lead: z.object({ name: z.string(), degrees: z.string(), role: text }),
+        coordinators: z.array(z.object({ name: z.string(), role: text })),
+        clusters: z.array(z.object({
+          name: z.string(),
+          lead: z.string(),
+          members: z.array(z.string()),
+          topics: z.object({ en: z.array(z.string()), id: z.array(z.string()) }),
+          about: text
+        }))
+      })
+    }),
     news: defineCollection({ type: 'page', source: 'news/*.md', schema: post }),
     articles: defineCollection({ type: 'page', source: 'articles/*.md', schema: post })
   }

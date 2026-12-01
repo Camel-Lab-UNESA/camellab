@@ -40,7 +40,7 @@ The site runs at `http://localhost:3000`.
 
 ## Content
 
-News goes in `content/news`, articles in `content/articles`, and the about text in `content/about` and the team page in `content/team` (one file per language each). Posts are Markdown with the front matter described in `content/articles/how-to-publish.md`.
+News goes in `content/news`, articles in `content/articles`, and the about text in `content/about` (one file per language), and the team page in `content/team.yml`. Posts are Markdown with the front matter described in `content/articles/how-to-publish.md`.
 
 Users with the `internal` role can also publish from `/admin`. Saving commits the Markdown file to `GITHUB_REPO` on `GITHUB_BRANCH` with the GitHub Contents API, then Vercel redeploys. Requires `GITHUB_TOKEN` with Contents read and write; see `.env.example`.
 

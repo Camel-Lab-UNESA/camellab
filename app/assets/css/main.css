@@ -337,6 +337,37 @@
   .editor-back:hover { color: var(--ink); }
   .editor-status { font-size: 0.8125rem; color: var(--muted); }
 
+  /* Team page: the lead's name is sized to the output's width, like the landing wordmark. */
+  .team-lead { container-type: inline-size; }
+  .team-log { padding-left: 2ch; text-indent: -2ch; }
+  .team-log::before { content: "> " / ""; color: var(--ultra); }
+  .team-name {
+    margin-top: 0.75rem;
+    margin-left: -0.04em;
+    font-size: min(11cqi, 6rem);
+    font-weight: 800;
+    font-stretch: 118%;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .team-degrees { margin-top: 1rem; font-size: 1.25rem; font-weight: 500; line-height: 1.45; color: var(--ink); }
+  .team-kv { display: grid; gap: 0.6rem; font-family: var(--font-mono); font-size: 0.9375rem; }
+  .team-kv dt { color: var(--muted); }
+  .team-kv dd { font-weight: 700; color: var(--ink); }
+  @media (min-width: 30rem) {
+    .team-kv { grid-template-columns: max-content minmax(0, 1fr); gap: 0.35rem 1.5rem; }
+    .team-kv > div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+  }
+  .team-cluster { display: grid; gap: 1.75rem 3rem; }
+  .team-field { max-width: 16ch; font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 800; font-stretch: 112%; letter-spacing: -0.03em; line-height: 1; color: var(--ink); text-wrap: balance; }
+  .team-cluster .stdout { display: grid; gap: 0.3rem; }
+  .team-about { margin-top: 1.25rem; max-width: 60ch; color: var(--muted); }
+  @media (min-width: 64rem) {
+    .team-cluster { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  }
+
   /* DataFrame output */
   .df { overflow-x: auto; }
   .df table { width: 100%; border-collapse: collapse; font-size: 1rem; }

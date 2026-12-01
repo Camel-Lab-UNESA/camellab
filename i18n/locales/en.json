@@ -21,6 +21,13 @@
     "noResults": "No results for “{q}”.",
     "results": "{n} result | {n} results"
   },
+  "team": {
+    "title": "Team",
+    "description": "The people at Camellab and the fields they research.",
+    "clusters": "Research clusters",
+    "lead": "Lead",
+    "members": "Members"
+  },
   "home": {
     "title": "AI research lab at Universitas Negeri Surabaya",
     "aboutAction": "About the lab",

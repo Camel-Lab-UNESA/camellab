@@ -21,6 +21,13 @@
     "noResults": "Tidak ada hasil untuk “{q}”.",
     "results": "{n} hasil"
   },
+  "team": {
+    "title": "Tim",
+    "description": "Orang-orang di Camellab dan bidang riset mereka.",
+    "clusters": "Klaster riset",
+    "lead": "PJ",
+    "members": "Anggota"
+  },
   "home": {
     "title": "Lab riset AI Universitas Negeri Surabaya",
     "aboutAction": "Tentang lab",

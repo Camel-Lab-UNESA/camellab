@@ -1,0 +1,42 @@
+# Names are written once; text that differs per language has an en and an id version.
+lead:
+  name: Ervin Yohannes
+  degrees: S.Kom., M.Kom., M.Sc., Ph.D.
+  role: { en: Research coordinator, id: Koordinator riset }
+
+coordinators:
+  - name: Ramdani Mulyadi
+    role: { en: Internship coordinator, id: Koordinator magang }
+  - name: Mareta
+    role: { en: Secretary, id: Sekretaris }
+
+clusters:
+  - name: Computer Vision & Visual Intelligence
+    lead: Sulthania
+    members: [Mareta, Elsa]
+    topics:
+      en: [Object detection and classification, Image processing, Edge AI deployment]
+      id: [Deteksi dan klasifikasi objek, Image processing, Edge AI deployment]
+    about:
+      en: Builds on the lab's track record in detecting defective coffee beans and chili leaf disease. Internship topics can lean toward lightweight detection models or deployment on Streamlit or edge devices.
+      id: Sejalan dengan track record lab pada deteksi biji kopi cacat dan penyakit daun cabai. Topik magang bisa diarahkan ke lightweight detection model atau deployment berbasis Streamlit/edge device.
+
+  - name: Intelligent Transportation Systems
+    lead: Wisnu
+    members: [Fawaz, Chelo]
+    topics:
+      en: [Adaptive traffic signal control, Vehicle and traffic violation detection, Traffic flow analysis]
+      id: [Adaptive traffic signal control, Deteksi kendaraan dan pelanggaran lalu lintas, Analisis arus lalu lintas]
+    about:
+      en: Continues the lab's ongoing deep reinforcement learning research on signal control.
+      id: Melanjutkan garis riset deep reinforcement learning untuk pengendalian sinyal yang sudah berjalan.
+
+  - name: AI Sensing & Applied Intelligence
+    lead: Arif
+    members: [Dani, Ali, Kanzul, Vasya]
+    topics:
+      en: [WiFi CSI-based human activity recognition, Sensor fusion, Recommender systems, Applied NLP]
+      id: [WiFi CSI-based human activity recognition, Sensor fusion, Sistem rekomendasi, NLP terapan]
+    about:
+      en: Home to the lab's non-visual AI research, which has long been part of its output.
+      id: Klaster ini menampung riset AI non-visual yang selama ini juga menjadi bagian output lab.
